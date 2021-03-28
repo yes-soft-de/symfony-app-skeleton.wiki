@@ -1,1 +1,1 @@
-Welcome to the symfony-app-skeleton wiki!
+Welcome to the local symfony-app-skeleton wiki!
