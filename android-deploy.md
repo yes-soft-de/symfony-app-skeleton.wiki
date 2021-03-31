@@ -10,7 +10,7 @@ But we have developed a 3-stages deploy process depending on Git Actions.
 
 And those are advised to work as follows.
 
-### Artifacts
+## Artifacts
 
 This can be considered as an internal build. this build is uploaded to the artifacts folder inside the build pipeline.
 
@@ -32,6 +32,6 @@ The release download is resumable (in most of the cases) and follows the same vi
 
 Note: This is the current way of delivery followed in Yes-Soft.
 
-### Play Store Internal Test Release 
+## Play Store Internal Test Release 
 
 This is an internal release, deployed on Google Play. Usually we can specify an internal testing team list, and we release only to them. when it checks out, we can advance this release to the next stages like public beta and production full release. We recommend advancing the release manually for maximum confidence.
